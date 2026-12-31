@@ -5,12 +5,10 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@jsquash/avif@npm:^1.0.2":
-  version: 1.0.2
-  resolution: "@jsquash/avif@npm:1.0.2"
-  dependencies:
-    wasm-feature-detect: "npm:^1.2.11"
-  checksum: 8/1fcb422cecd4467be4008125445c21fe71059b4807e9d13cb6e1907bab9d1011b0031971e70d65298822eb68c1609dbe8e96544abca99867553803d7af18ec72
+"@jsquash/avif@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@jsquash/avif@npm:3.0.0"
+  checksum: 10c0/6f6b06b791acd0d1fd71c60873c592f98ab4dc91d5dabb137df45a7eca202f41ad244715f0799966568901c6a7f70abfa4f0061b09aee4c656f7399e5bb18f32
   languageName: node
   linkType: hard
 
@@ -50,7 +48,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@privyid/omg@workspace:."
   dependencies:
-    "@jsquash/avif": "npm:^1.0.2"
+    "@jsquash/avif": "npm:^3.0.0"
     "@jsquash/jpeg": "npm:^1.1.5"
     "@jsquash/oxipng": "npm:^2.0.0"
     "@jsquash/resize": "npm:^2.0.0"
