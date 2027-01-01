@@ -30,10 +30,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsquash/resize@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "@jsquash/resize@npm:2.0.0"
-  checksum: 10c0/f094cdac0faa7a9e9e82f20c46d6fb229140f5ca382b5199861beb9c76e55442942b2c03e09279db07de585357fba147d9994173027b79d46da3cf07b9673665
+"@jsquash/resize@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@jsquash/resize@npm:3.0.0"
+  checksum: 10c0/0d46e7137e9909857d5af18c37bb2908ad1837bad7d6d6dbd1e95cc8fd4751c02d8d9605a4a63dc743d952a4802b5864b4a1fbc1fb059673ba659a9cc4c09cc9
   languageName: node
   linkType: hard
 
@@ -53,7 +53,7 @@ __metadata:
     "@jsquash/avif": "npm:^1.0.2"
     "@jsquash/jpeg": "npm:^1.1.5"
     "@jsquash/oxipng": "npm:^2.0.0"
-    "@jsquash/resize": "npm:^2.0.0"
+    "@jsquash/resize": "npm:^3.0.0"
     "@jsquash/webp": "npm:^1.1.3"
   languageName: unknown
   linkType: soft
