@@ -37,12 +37,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsquash/webp@npm:^1.1.3":
-  version: 1.1.3
-  resolution: "@jsquash/webp@npm:1.1.3"
-  dependencies:
-    wasm-feature-detect: "npm:^1.2.11"
-  checksum: 8/e74c6ef3b4d2e6895aacd0b054871f3f60147ccded0e67f91b2ae071d968c23cb5fd14ca6ca15f2eb5d8b6b871b1fc66f05acc4575e4fb064165d16b57d387f9
+"@jsquash/webp@npm:^2.0.0":
+  version: 2.1.0
+  resolution: "@jsquash/webp@npm:2.1.0"
+  checksum: 10c0/da07c9a806ef606008d0a446c37947838de290c8d5dacc4b8cd511357f99275ee16317161fa333fe98cc73155cd5f6e34fe469fc854b729f97183c3018233df5
   languageName: node
   linkType: hard
 
@@ -54,7 +52,7 @@ __metadata:
     "@jsquash/jpeg": "npm:^1.1.5"
     "@jsquash/oxipng": "npm:^2.0.0"
     "@jsquash/resize": "npm:^2.0.0"
-    "@jsquash/webp": "npm:^1.1.3"
+    "@jsquash/webp": "npm:^2.0.0"
   languageName: unknown
   linkType: soft
 
