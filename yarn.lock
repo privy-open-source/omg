@@ -14,10 +14,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jsquash/jpeg@npm:^1.1.5":
-  version: 1.1.5
-  resolution: "@jsquash/jpeg@npm:1.1.5"
-  checksum: 8/d91d77d8fd317fbb911749db49bd3b42aba06acfc563768e2a32da2ede60aac9263ed82a72e1dcd36c8b42b56c3d18bc2cf365f5acbb53a4b10e5439df8d7e11
+"@jsquash/jpeg@npm:^2.0.0":
+  version: 2.1.0
+  resolution: "@jsquash/jpeg@npm:2.1.0"
+  checksum: 10c0/f8f3e651638290719a23d6f273985aa73c2e71d0bf13bdc7d5e3d96495782500c0f3638d1a04c55b3d5a9122787d5cf134f24cd98b5de143746e2690740b9912
   languageName: node
   linkType: hard
 
@@ -51,7 +51,7 @@ __metadata:
   resolution: "@privyid/omg@workspace:."
   dependencies:
     "@jsquash/avif": "npm:^1.0.2"
-    "@jsquash/jpeg": "npm:^1.1.5"
+    "@jsquash/jpeg": "npm:^2.0.0"
     "@jsquash/oxipng": "npm:^2.0.0"
     "@jsquash/resize": "npm:^2.0.0"
     "@jsquash/webp": "npm:^1.1.3"
